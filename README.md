@@ -7,6 +7,7 @@ My TypeScript solutions to [Advent of Code](https://adventofcode.com), the yearl
 ```
 2026/
   day1/
+    description.txt
     solution.ts
     sample.txt
     input.txt
