@@ -1,25 +1,39 @@
 # 🎄 Advent of Code
 
-My JavaScript solutions to [Advent of Code](https://adventofcode.com), the yearly Christmas-themed programming puzzles.
+My TypeScript solutions to [Advent of Code](https://adventofcode.com), the yearly Christmas-themed programming puzzles.
 
 ## Structure
 
 ```
-2025/
-  day01/
-    solution.js
+2026/
+  day1/
+    solution.ts
+    sample.txt
     input.txt
-  day02/
+  day2/
   ...
-2024/
-  day01/
+2025/
+  day1/
   ...
 ```
 
 ## Run
 
+Requires Node 22.18+ (runs `.ts` natively, no build step).
+
 ```bash
-node 2025/day01/solution.js
+npm run solve 1 sample   # day 1 against sample.txt
+npm run solve 1 task     # day 1 against input.txt (default)
+npm run solve 1 task 2025  # pick a year (defaults to the current year)
+```
+
+Solutions read the chosen file with `readInput()` from `utils.ts`.
+
+Type-check everything:
+
+```bash
+npm install
+npm run typecheck
 ```
 
 ## Inputs
