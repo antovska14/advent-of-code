@@ -2,7 +2,7 @@ import { readInput, shouldSolve } from "../../utils.ts";
 
 function solve() {
   // red, orange, yellow, green, blue, violet
-  const waypoints = "roygbv".split("");
+  const waypoints = "oygbvr".split("");
 
   const calculateTotalDistance = (stringArray: string[], waypoints: string[]) => {
     let currentItem = "r"
@@ -37,8 +37,8 @@ function solve() {
   if (shouldSolve(2)) {
     const inputArray = readInput().split("");
 
-    const charWeights: Record<string, number> = { r: 6 }
-    for (let i = waypoints.length - 1; i > 0; i--) {
+    const charWeights: Record<string, number> = {}
+    for (let i = 0; i < waypoints.length; i++) {
       charWeights[waypoints[i]] = i
     }
 
