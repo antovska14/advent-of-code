@@ -25,10 +25,11 @@ Requires Node 22.18+ (runs `.ts` natively, no build step).
 ```bash
 npm run solve 1 sample   # day 1 against sample.txt
 npm run solve 1 task     # day 1 against input.txt (default)
+npm run solve 1 sample 2  # only part 2 (both parts when omitted)
 npm run solve 1 task 2025  # pick a year (defaults to the current year)
 ```
 
-Solutions read the chosen file with `readInput()` from `utils.ts`.
+Each part is wrapped in `if (shouldSolve(n))` and reads the input with `readInput()`, both from `utils.ts`.
 
 Type-check everything:
 
